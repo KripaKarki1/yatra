@@ -19,13 +19,13 @@ const trekDetails = {
             "Classic high-altitude trekking route with teahouse stay"
         ],
         budget: {
-            total: "$1500 - $2500 USD per person",
+            total: "$1000 - $1500 USD per person",
             breakdown: {
                 permits: "$250 (TIMS + National Park)",
-                accommodation: "$400 (teahouses)",
-                food: "$300 (meals during trek)",
+                accommodation: "$200 (teahouses)",
+                food: "$200 (meals during trek)",
                 transportation: "$200 (flights + transfers)",
-                guidePorter: "$350 (guide + porter services)"
+                guidePorter: "$250 (guide + porter services)"
             }
         },
         route: "Kathmandu - Lukla - Phakding - Namche Bazaar - Tengboche - Dingboche - Lobuche - Gorak Shep - Everest Base Camp - Return",
